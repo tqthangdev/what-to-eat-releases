@@ -1,9 +1,18 @@
 # Changelog
 
+## v0.4.2 — 2026-12-25
+
+### Sửa lỗi & Cải thiện
+- **Khôi phục layout thích ứng ngang/dọc (mobile & tablet):** đưa lại cấu trúc từ bản `e5636f6` sử dụng `landscape` (`width > height`), dùng một `ResultSign` duy nhất cho cả hai hướng để xoay máy không mất trạng thái.
+- **Tối ưu hiển thị theo kích thước màn hình:**
+  - **Ngang:** bố cục 2 cột (bảng hiệu bên trái, điều khiển và lịch sử bên phải).
+  - **Dọc:** bố cục 1 cột; trên tablet dọc phần lịch sử đặt dưới cùng để bảng hiệu tự co giãn gọn gàng.
+- **Đồng bộ điều khiển với hệ thống Skin:** giữ nguyên màn hình Cài đặt (`Chế độ màu` + `Skin bảng hiệu`), đồng thời sử dụng lại `ChoiceRow` (tự khóa **Cơm nhà** khi chọn bữa **Sáng**) và `SpinButton`.
+
 ## v0.4.1 — 2026-12-25
 
 ### Sửa lỗi & Cải thiện
-- **Khôi phục layout dọc (mobile/tablet portrait):** bỏ `ScrollView` ở chế độ màn hình dọc, chuyển về `VerticalLayout` toàn màn hình (`vertical-stretch: 1` cho `ResultSign`, `min-height: 220px`) để bảng hiệu hộp bí ẩn tự giãn đều, gọn gàng và không phải cuộn.
+- **Cập nhật layout dọc (mobile portrait):** bỏ `ScrollView` ở chế độ màn hình dọc, chuyển sang `VerticalLayout` toàn màn hình (`vertical-stretch: 1` cho `ResultSign`, `min-height: 220px`).
 
 ## v0.4.0 — 2026-12-25
 
