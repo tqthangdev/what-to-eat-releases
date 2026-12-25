@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.0 — 2026-12-25
+
+### Cải thiện
+- **Tối ưu layout mobile & tablet:** tinh chỉnh bố cục, khoảng cách và thành phần hiển thị (`app_content.slint`, `result_sign.slint`, `controls.slint`) cho cả điện thoại và máy tính bảng.
+- **Kiểm tra cập nhật trong app:** tích hợp tự động kiểm tra phiên bản mới từ GitHub Releases ngay trong mục Giới thiệu.
+- **Loại bỏ logo Slint** khỏi mục Giới thiệu cho giao diện gọn gàng hơn.
+
 ## v0.1.0 — Bản phát hành đầu tiên
 
 ### Tính năng chính
