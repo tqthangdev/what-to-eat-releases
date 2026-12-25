@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.4.0 — 2026-12-25
+
+### Tính năng mới
+- **Hệ thống giao diện (Skin):** bổ sung 4 skin mới (**Mặc định**, **Bình dân**, **Neon**, **Tết**) với bộ mái hiên sọc (`awning.svg`) và hộp bí ẩn (`box-close.png` / `box-open.png`) riêng biệt cho từng phong cách.
+- **Gom màn hình Cài đặt:** hợp nhất các tùy chọn cài đặt, chọn giao diện (Skin) và chế độ Sáng/Tối vào một màn hình thống nhất kèm nút quay lại (`back.svg`) và icon cài đặt (`settings.svg`).
+
+### Cải thiện
+- **Dọn dẹp & tổ chức lại asset:** chuyển toàn bộ ảnh hộp bí ẩn cũ vào `assets/skins/<skin>/`, loại bỏ các file SVG hộp cũ không còn dùng (`mystery_box_body.svg`, `mystery_box_lid.svg`).
+- **Tối ưu theme & bảng màu:** mở rộng `schemes.slint` và `theme.slint` để hỗ trợ chuyển đổi linh hoạt giữa các skin.
+
 ## v0.3.0 — 2026-12-25
 
 ### Tính năng mới
