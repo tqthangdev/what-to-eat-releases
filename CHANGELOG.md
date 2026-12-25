@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4.1 — 2026-12-25
+
+### Sửa lỗi & Cải thiện
+- **Khôi phục layout dọc (mobile/tablet portrait):** bỏ `ScrollView` ở chế độ màn hình dọc, chuyển về `VerticalLayout` toàn màn hình (`vertical-stretch: 1` cho `ResultSign`, `min-height: 220px`) để bảng hiệu hộp bí ẩn tự giãn đều, gọn gàng và không phải cuộn.
+
 ## v0.4.0 — 2026-12-25
 
 ### Tính năng mới
