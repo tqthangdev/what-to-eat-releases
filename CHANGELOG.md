@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.0 — 2026-12-25
+
+### Tính năng mới
+- **Tải và cài đặt APK trực tiếp trong app (Android):** bổ sung `installer.rs` cùng quyền `REQUEST_INSTALL_PACKAGES` để tải bản cập nhật và mở trình cài đặt ngay trong ứng dụng.
+- **Cải thiện trạng thái nút cập nhật:** đổi nhãn nút từ **"Tải và cài đặt"** sang **"Cài đặt"** sau khi tải xong, khóa nút **"Kiểm tra cập nhật"** và giữ nguyên trạng thái khi đang tải hoặc chờ cài.
+
 ## v0.2.0 — 2026-12-25
 
 ### Cải thiện
