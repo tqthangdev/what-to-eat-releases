@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.4 — 2026-12-25
+
+### Cải thiện & Sửa lỗi
+- **Loại bỏ icon loại món đi kèm:** xóa `dry.svg`, `family_meal.svg`, `soup.svg` cùng toàn bộ property/binding liên quan trong `ResultSign`, `AppContent`, `MainWindow` và `src/lib.rs` để bảng hiệu tập trung gọn gàng vào tên món.
+- **Thêm animation đóng hộp khi nhấn Xóa:** text kết quả trồi xuống & mờ dần, đồng thời chuyển sang `box-close` (fade-in) và bắt đầu đung đưa ngay lập tức để tránh khoảng khựng.
+- **Chỉnh màu nền panel skin Tết:** đổi `Theme.sign` của skin Tết (`skin-id == 3`) sang `#6B1212` để hộp quà đỏ nổi bật rõ hơn trên nền.
+
 ## v0.4.3 — 2026-12-25
 
 ### Cải thiện
