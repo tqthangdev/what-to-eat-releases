@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.4.3 — 2026-12-25
+
+### Cải thiện
+- **Dọn gọn bảng hiệu (`ResultSign`):** bỏ dòng hướng dẫn *"Chạm hộp hoặc bấm Quay món"* ở đáy panel và bỏ hàng nhãn phân loại • bữa ăn bên dưới tên món; căn lại hộp bí ẩn về chính giữa panel.
+- **Thêm chuyển động chờ cho hộp bí ẩn:** bổ sung hiệu ứng lắc lư nhẹ và nhấp nhô liên tục theo hàm `sin()` (~60 fps) cho ảnh hộp tĩnh của từng skin khi chưa quay, tách riêng animation vào `Image` để khung bảng hiệu luôn đứng yên.
+
 ## v0.4.2 — 2026-12-25
 
 ### Sửa lỗi & Cải thiện
